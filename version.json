@@ -1,7 +1,14 @@
 {
-  "version": "1.9.0",
-  "download_url": "https://github.com/shany8102/QC/releases/download/1.9.0/QC_Manager_Setup_1.9.0.exe",
-  "release_notes": "QC Manager 1.9.0",
+  "version": "2.0.0",
+  "download_url": "https://github.com/shany8102/QC/releases/download/2.0.0/QC_Manager_Setup_2.0.0.exe",
+  "release_notes": "
+- Date converter: click the live date pill in the bottom bar to open a two-way Gregorian ↔ Solar (Jalali) converter. Type in either box, or pick a date from its calendar. The other box updates at once. Use the swap button to exchange the two values.
+- Calendar picker: the custom start and end date boxes in Controls have a drop-down calendar. It follows your calendar format. You can still type the date.
+- Live date pill: the bottom bar shows a live clock with a calendar icon and seconds. Choose Gregorian or Jalali in Settings → Application → Display calendar.
+- New drop-down look: every drop-down box uses one shared style with a painted arrow, teal outline on hover and when open, and an arrow flip animation.
+- Farsi support: the new widgets follow the right-to-left layout.
+- Fixed: the calendar popup shows all day numbers and stays inside the screen near the edges.
+",
   "contact_email": "shantiaaa815454@gmail.com",
   "mandatory": false,
   "sha256": ""
